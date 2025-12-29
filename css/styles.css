@@ -1,0 +1,38 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #ffffff;
+  color: #111;
+}
+
+/* Imagen superior */
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Videos */
+.videos {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.video-section {
+  margin-bottom: 64px;
+}
+
+.video-section video {
+  width: 100%;
+  height: auto;
+  background-color: #000;
+  border-radius: 6px;
+}
